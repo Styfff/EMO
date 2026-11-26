@@ -1,0 +1,7 @@
+jazz_bass
+cajon
+shaker
+frame_drum
+harmonica
+hand_chimes
+sus_cymbal

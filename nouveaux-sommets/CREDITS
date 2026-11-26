@@ -1,0 +1,31 @@
+NOUVEAUX SOMMETS — third-party material used in this film
+==========================================================
+
+Picture
+- Everything on screen is drawn in code (Canvas 2D) for this film: mountains, rope team, flag, workshop wall. No photographs, footage, fonts, logos or generated images.
+- engine/silk.js (screen-print ink engine: ink layers, squeegee, paper textures) is copied unchanged from the Lemo-Opuscar library,
+  styles/silkscreen-poster/demo/engine/silk.js — https://github.com/lemomo-ai/lemo-opuscar
+  Licence: MIT. Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab.
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files
+  (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge,
+  publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so,
+  subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or
+  substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+  Full text: https://github.com/lemomo-ai/lemo-opuscar/blob/main/LICENSES/MIT.txt
+- Rendering and audio tools used at build time (not shipped in the film): Lemo-Opuscar core/ (MIT), headless Chromium (Playwright), ffmpeg.
+
+Music (original score, music/compose.py)
+- Guitar: physical modelling (Karplus–Strong, core/audio/pluck.py), pure synthesis, no licence requirement.
+- Samples (CC0 1.0, no attribution required; credited with thanks):
+  - Jazz double bass "Sneakybass" — Karoryfer Samples / sfzinstruments (https://github.com/sfzinstruments)
+  - Cajón, shaker, frame drum, chromatic harmonica, hand chimes, suspended cymbal — Versilian Community Sample Library (VCSL), Versilian Studios (https://github.com/sgossner/VCSL)
+
+Sound effects and ambience
+- All synthesised procedurally (filtered noise, oscillators) in mix.py and Lemo-Opuscar core/audio/sfx.py. No recordings.
+
+Voice
+- None.
+
+Brand
+- The film carries no logo, brand name or text, at the client's request. The theme ("Tous à la conquête de nouveaux sommets !") and the
+  stage design inspired the subject only. Adding a client logo later requires the client's logo file and their permission.
